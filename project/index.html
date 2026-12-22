@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Result Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>STUDENT RESULT PORTAL</h1>
+
+        <p>Enter Roll Number to Search Results</p>
+
+        <input type="text" id="rollInput"
+        placeholder="Enter Roll Number">
+
+        <button onclick="searchResult()">Search</button>
+
+        <p id="error"></p>
+
+        <div id="result" style="display:none;">
+
+            <h2>Examination Result</h2>
+
+            <p>Name: <span id="studentName"></span></p>
+
+            <p>Roll Number: <span id="studentRoll"></span></p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>S.No</th>
+                        <th>Subject</th>
+                        <th>Marks</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="subjectDetails"></tbody>
+            </table>
+
+            <h3>Total: <span id="total"></span>/1000</h3>
+
+            <h3>Percentage: <span id="percentage"></span>%</h3>
+
+            <h3>Result: <span id="overall"></span></h3>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
